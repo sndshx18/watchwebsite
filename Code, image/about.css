@@ -1,0 +1,369 @@
+
+:root {
+    --primary-color: #28a745;
+    --secondary-color: #ffc107;
+    --text-color: #343a40;
+    --background-color: #f8f9fa;
+    --hover-color: #218838;
+    --box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    --transition-time: 0.3s;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+section{
+    padding: 3rem 9%;
+}
+
+.heading{
+    text-align: center;
+    color: var(--text-color);
+    text-transform: uppercase;
+    padding-bottom: 3.5rem;
+    font-size: 4rem;
+}
+
+.heading span{
+    color: var(--secondary-color);
+    text-transform: uppercase;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 0.9rem 3rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+
+}
+
+.btn:hover{
+    background: var(--hover-color);
+}
+ header{
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 1rem 5%;
+    gap:20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+ }
+ 
+header .logo{
+    font-size: 4rem;
+    color: var(--secondary-color);
+    font-weight: bolder;
+}
+
+header .logo span{
+    color: var(--primary-color);
+
+}
+
+header .navbar a{
+    font-size: 1.3rem;
+    padding: 0 1.3rem;
+    color: var(--text-color);
+}
+
+header .icons a{
+    font-size: 30px;
+    color: var(--text-color);
+    margin-left: 1.5rem;
+    font-weight: bold;
+
+}
+header .icons a:hover{
+    color: var(--secondary-color);
+}
+
+header #toggler{
+    display: none;
+}
+
+header .fa-bars{
+    font-size: 3rem;
+    color: var(--text-color);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+    border: 1rem solid rgba(0, 0, 0, 0.3);
+    display: none;
+}
+
+
+.search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 20px;
+}
+.search form{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.search input[type="text"]{
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 20px;
+    outline: none;
+    width: 250px;
+}
+
+.search input[type="text"]:focus{
+    box-shadow: 0 0 5px #00aaff;
+
+}
+.search button {
+    background-color: #00aaff; 
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 0 20px 20px 0; 
+    cursor: pointer;
+    font-size: 16px;
+}
+.search button:hover{
+    background-color: #0077cc;
+}
+
+.heading {
+    text-align: center;
+    font-size: 4rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+    box-sizing: border-box;
+}
+/*About US section */
+
+.section_aboutus {
+    width: 80vw;
+    height: 80vh;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 30px;
+
+}
+
+.image-section img {
+    width: 500px;
+    height: 500px;
+}
+
+
+.section_container {
+    width: 70vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+
+/*Our Team Section */
+
+.team_heading {
+    text-align: center;
+    margin: 50px 0 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.team_heading h1 {
+    font-size: 3em;
+    color: #333;
+    font-weight: bold;
+    margin: 0;
+    padding: 10px 20px;
+    display: inline-block;
+    border-bottom: 3px solid #036039;
+    /* Accent underline */
+}
+.social{
+    font-size: 30px;
+}
+
+
+
+
+.section_people {
+
+    width: 80vw;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.item {
+    max-width: 350px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+
+}
+
+.item h1 {
+    font-size: 1.5em;
+    color: #333;
+
+    margin-bottom: 10px;
+}
+
+.item p {
+    font-size: 1em;
+
+    color: #666;
+
+    margin: 5px 0;
+}
+
+.item:hover {
+    transform: scale(1.05);
+    /* Slight zoom effect */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+    /* More pronounced shadow */
+}
+ .item a{
+    font-size: 40px;
+
+    
+ }
+
+
+/*Feedback Form*/
+
+.feedback {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.feedback h1 {
+    text-align: center;
+    color: #333;
+}
+
+.feedback form {
+    display: flex;
+    flex-direction: column;
+}
+
+.feedback label {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #555;
+}
+
+.feedback input,
+.feedback textarea,
+.feedback button {
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.feedback textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+.feedback button {
+    margin-top: 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.feedback button:hover {
+    background-color: #0056b3;
+}
+
+.confirmation {
+    display: none;
+    margin-top: 20px;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+header a{
+    font-size: 35px;
+}
+
+.navbar a:hover,
+.navbar .home-active {
+    background: var(--secondary-color);
+    border-radius: 5rem;
+    color: #fff;
+    transition: background 0.5s;
+}
